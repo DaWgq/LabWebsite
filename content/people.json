@@ -36,8 +36,8 @@
     { "name": "Xiaoqing Liu", "degree": "Bachelor", "startYear": 2024, "area": "Internet of Things", "photo": "assets/img/lxq.jpg" }
   ],
   "alumni": [
-    { "name": "Yitao Fang", "year": 2026, "destination": "KCL (PhD)" },
-    { "name": "Hanwen Zhang", "year": 2026, "destination": "KCL (PhD)" },
-    { "name": "Dongkang Zhang", "year": 2026, "destination": "EdUHK (PhD)" },
+    { "name": "Yitao Fang", "year": 2026, "destination": "KCL (Research Master's)" },
+    { "name": "Hanwen Zhang", "year": 2026, "destination": "KCL (Research Master's)" },
+    { "name": "Dongkang Zhang", "year": 2026, "destination": "EdUHK (Taught Master's)" },
   ]
 }
