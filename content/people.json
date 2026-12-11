@@ -22,7 +22,7 @@
   "students": [
     { "name": "Yitao Fang", "degree": "Bachelor", "startYear": 2022, "area": "Internet of Things", "photo": "assets/img/fyt.jpg" },
     { "name": "Dongkang Zhang", "degree": "Bachelor", "startYear": 2022, "area": "Internet of Things", "photo": "assets/img/zdk.jpg" },
-    { "name": "Hanwen Zhang", "degree": "Bachelor", "startYear": 2022, "area": "Internet of Things", "photo": "assets/img/zhw.png" }，
+    { "name": "Hanwen Zhang", "degree": "Bachelor", "startYear": 2022, "area": "Internet of Things", "photo": "assets/img/zhw.png" },
     { "name": "Sunyu Jiang", "degree": "Bachelor", "startYear": 2023, "area": "Mechanical Engineering", "photo": "assets/img/jsy.png" }
   ],
   "autonomousDriving": [
